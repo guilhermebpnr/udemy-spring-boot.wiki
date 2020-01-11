@@ -17,3 +17,4 @@
 - develop unit tests for the DAO and Service layers methods using Mockito
 - create RESTful API endpoints using Spring MVC and JAX-RS compliant frameworks (Eclipse Jersey and JBoss RESTEasy)
 - develop integration tests using RESTEasy Client 
+- use Postman to generate HTTP requests to the API
